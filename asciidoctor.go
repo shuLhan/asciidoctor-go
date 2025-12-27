@@ -11,7 +11,7 @@ import "git.sr.ht/~shulhan/pakakeh.go/lib/math/big"
 
 const (
 	// Version of this module.
-	Version = `0.7.1`
+	Version = `0.7.2`
 
 	_lf = "\n"
 )

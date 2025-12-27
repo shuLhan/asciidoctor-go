@@ -5,6 +5,16 @@ Shulhan <ms@kilabit.info>
 :toc:
 :sectlinks:
 
+[#v0_7_2]
+== asciidoctor-go v0.7.2 (2025-12-27)
+
+This release update the README so the _doc directory can be served under
+https://kilabit.info/project/asciidoctor-go .
+
+The go.mod is updated to use minimum Go 1.24.0 and all dependencies has been
+updated to latest release.
+
+
 [#v0_7_1]
 == asciidoctor-go v0.7.1 (2025-04-18)
 
