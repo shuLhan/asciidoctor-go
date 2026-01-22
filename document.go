@@ -217,8 +217,9 @@ func (doc *Document) ToHTML(out io.Writer) (err error) {
 
 	docAttrValue, ok = doc.Attributes.Entry[DocAttrStylesheet]
 	if ok && len(docAttrValue) == 0 {
-		buf.WriteByte('\n')
-		buf.WriteString(_defaultCSS)
+		buf.WriteString("\n<style>\n")
+		buf.WriteString(DefaultCSS)
+		buf.WriteString("</style>\n")
 	}
 
 	fmt.Fprintf(buf, "\n</head>\n<body class=%q>\n", doc.classes.String())

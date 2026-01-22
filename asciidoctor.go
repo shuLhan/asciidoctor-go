@@ -7,7 +7,11 @@
 // [AsciiDoc markup]: https://asciidoctor.org/docs/what-is-asciidoc
 package asciidoctor
 
-import "git.sr.ht/~shulhan/pakakeh.go/lib/math/big"
+import (
+	_ "embed"
+
+	"git.sr.ht/~shulhan/pakakeh.go/lib/math/big"
+)
 
 const (
 	// Version of this module.
@@ -15,6 +19,9 @@ const (
 
 	_lf = "\n"
 )
+
+//go:embed default.css
+var DefaultCSS string
 
 func init() {
 	big.DefaultDigitPrecision = 6
