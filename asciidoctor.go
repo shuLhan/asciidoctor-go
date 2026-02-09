@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: 2020 M. Shulhan <ms@kilabit.info>
 // SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-FileCopyrightText: 2020 M. Shulhan <ms@kilabit.info>
 
 // Package asciidoctor is the Go module to parse the [AsciiDoc markup].
 // Its currently support converting the asciidoc to HTML5.
@@ -13,12 +13,10 @@ import (
 	"git.sr.ht/~shulhan/pakakeh.go/lib/math/big"
 )
 
-const (
-	// Version of this module.
-	Version = `0.7.2`
+// Version of this module.
+const Version = `0.7.3`
 
-	_lf = "\n"
-)
+const _lf = "\n"
 
 //go:embed default.css
 var DefaultCSS string
