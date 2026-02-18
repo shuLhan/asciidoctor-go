@@ -1,5 +1,5 @@
-// SPDX-FileCopyrightText: 2020 M. Shulhan <ms@kilabit.info>
 // SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-FileCopyrightText: 2020 M. Shulhan <ms@kilabit.info>
 
 package asciidoctor
 
@@ -1073,6 +1073,9 @@ func indexByteUnescape(in []byte, c byte) (out []byte, idx int) {
 				continue
 			}
 			return out, x
+		}
+		if isEsc {
+			isEsc = false
 		}
 		out = append(out, in[x])
 	}
