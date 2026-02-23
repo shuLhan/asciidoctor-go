@@ -423,6 +423,10 @@ This line separated by comment.
     ** Sub 2.2
   * List indented with space
 
+Paragraph followed by list,
+* One
+* Two
+
 ===  Custom markers
 
 [square]
