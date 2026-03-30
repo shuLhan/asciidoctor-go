@@ -373,7 +373,6 @@ h4,
 h5,
 h6 {
   display: flex;
-  flex-direction: row-reverse;
   justify-content: start;
   padding-bottom: 0.5em;
 }

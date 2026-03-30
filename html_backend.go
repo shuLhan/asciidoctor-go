@@ -1160,18 +1160,7 @@ func htmlWriteSection(doc *Document, el *element, out io.Writer) {
 
 	fmt.Fprintf(out, "\n<div class=%q>\n<%s id=%q>", class, tag, el.ID)
 
-	var (
-		withSectAnchors bool
-		withSectlinks   bool
-	)
-
-	_, withSectAnchors = doc.Attributes.Entry[docAttrSectAnchors]
-	if withSectAnchors {
-		fmt.Fprintf(out,
-			`<a class="anchor" href="#%s" aria-label="Anchor for %s"></a>`,
-			el.ID, el.ID)
-	}
-	_, withSectlinks = doc.Attributes.Entry[docAttrSectLinks]
+	_, withSectlinks := doc.Attributes.Entry[docAttrSectLinks]
 	if withSectlinks {
 		fmt.Fprintf(out, `<a class="link" href="#%s">`, el.ID)
 	}
@@ -1184,6 +1173,13 @@ func htmlWriteSection(doc *Document, el *element, out io.Writer) {
 
 	if withSectlinks {
 		fmt.Fprint(out, "</a>")
+	}
+
+	_, withSectAnchors := doc.Attributes.Entry[docAttrSectAnchors]
+	if withSectAnchors {
+		fmt.Fprintf(out,
+			`<a class="anchor" href="#%s" aria-label="Anchor for %s"></a>`,
+			el.ID, el.ID)
 	}
 	fmt.Fprintf(out, "</%s>", tag)
 
