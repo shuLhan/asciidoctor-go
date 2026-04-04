@@ -118,7 +118,10 @@ Each supported feature is linked to official
   - Attributes (reference)
   - Replacements
   - Preventing Substitutions
-- Listing Blocks
+- Verbatim and Sources Block
+  - ❌ [Source Code Blocks](https://docs.asciidoctor.org/asciidoc/latest/verbatim/source-blocks/)
+  - ✅ [Listing Blocks](https://docs.asciidoctor.org/asciidoc/latest/verbatim/listing-blocks/)
+  - ✅ [Literal Blocks](https://docs.asciidoctor.org/asciidoc/latest/verbatim/literal-blocks/)
 - Passthroughs
   - Passthrough Blocks
 - Open Blocks

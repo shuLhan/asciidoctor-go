@@ -1,0 +1,51 @@
+>>> WithTab
+
+A paragraph.
+
+	Literal paragraph with tab.
+		Literal paragraph with tab.
+	Literal paragraph with tab.
+
+End of section.
+
+<<< WithTab
+
+<div class="paragraph">
+<p>A paragraph.</p>
+</div>
+<div class="literalblock">
+<div class="content">
+<pre>Literal paragraph with tab.
+	Literal paragraph with tab.
+Literal paragraph with tab.</pre>
+</div>
+</div>
+<div class="paragraph">
+<p>End of section.</p>
+</div>
+
+>>> WithSpaces
+
+A paragraph.
+
+  Literal paragraph with two spaces.
+  Literal paragraph with two spaces.
+  Literal paragraph with two spaces.
+
+End of section.
+
+<<< WithSpaces
+
+<div class="paragraph">
+<p>A paragraph.</p>
+</div>
+<div class="literalblock">
+<div class="content">
+<pre>Literal paragraph with two spaces.
+Literal paragraph with two spaces.
+Literal paragraph with two spaces.</pre>
+</div>
+</div>
+<div class="paragraph">
+<p>End of section.</p>
+</div>
