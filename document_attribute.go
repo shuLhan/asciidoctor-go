@@ -73,6 +73,7 @@ func newDocumentAttribute() DocumentAttribute {
 		Entry: map[string]string{
 			DocAttrGenerator:       `asciidoctor-go ` + Version,
 			docAttrLastUpdateLabel: `Last updated`,
+			docAttrTOCTitle:        `Table of Contents`,
 			docAttrLastUpdateValue: ``,
 			docAttrSectIDs:         ``,
 			docAttrShowTitle:       ``,

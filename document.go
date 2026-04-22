@@ -17,7 +17,6 @@ import (
 const (
 	defSectnumlevels  = 3
 	defTOCLevel       = 2
-	defTOCTitle       = `Table of Contents`
 	defTitleSeparator = ':'
 	defVersionPrefix  = `version `
 )
@@ -53,7 +52,6 @@ type Document struct {
 	rawAuthors  string
 	rawRevision string
 	tocPosition string
-	tocTitle    string
 
 	Title DocumentTitle
 
@@ -80,7 +78,6 @@ func newDocument() (doc *Document) {
 		},
 		TOCLevel:   defTOCLevel,
 		tocClasses: attributeClass{},
-		tocTitle:   defTOCTitle,
 		Attributes: newDocumentAttribute(),
 		classes:    attributeClass{},
 		anchors:    make(map[string]*anchor),
@@ -423,12 +420,8 @@ func (doc *Document) tocHTML(out io.Writer) {
 		}
 	}
 
-	v, ok = doc.Attributes.Entry[docAttrTOCTitle]
-	if ok && len(v) > 0 {
-		doc.tocTitle = v
-	}
-
-	fmt.Fprintf(out, _htmlToCBegin, doc.tocClasses.String(), doc.tocTitle)
+	v = doc.Attributes.Entry[docAttrTOCTitle]
+	fmt.Fprintf(out, _htmlToCBegin, doc.tocClasses.String(), v)
 	htmlWriteToC(doc, doc.content, out, 0)
 	fmt.Fprint(out, "\n</div>")
 }
