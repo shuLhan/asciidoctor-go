@@ -14,9 +14,9 @@ see
 ## Documentation
 
 See the
-[Go module documentation](https://pkg.go.dev/git.sr.ht/~shulhan/asciidoctor-go)
+[Go module documentation](https://pkg.go.dev/kilabit.info/asciidoctor-go)
 for the API and examples on how to use this library to parse and render
-Asciidoc file.
+AsciiDoc file.
 
 During reverse engineering the AsciiDoc markup, we write the syntax, rules,
 and format in
@@ -299,7 +299,7 @@ If you found one, please report it
 [Changelog](https://kilabit.info/project/asciidoctor-go/CHANGELOG.html)::
 List of each releases and their changes.
 
-[Repository](https://git.sr.ht/~shulhan/asciidoctor-go)::
+[Repository](https://git.kilabit.info/asciidoctor-go/)::
 Link to the source code.
 
 [Mailing list](https://lists.sr.ht/~shulhan/asciidoctor-go)::
