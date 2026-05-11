@@ -13,6 +13,17 @@ Legend,
 * 💧: Chores
 
 
+[#v0_8_0]
+== asciidoctor-go v0.8.0 (2026-05-11)
+
+This is a major release where we move the Go module to
+`kilabit.info/asciidoctor-go` and git repository to
+https://git.kilabit.info/asciidoctor-go .
+
+The license also changes from GPL-3.0-or-later to GPL-3.0-only, because the
+"or-later" is too broad and there is none that exists right now.
+
+
 [#v0_7_5]
 == asciidoctor-go v0.7.5 (2026-05-11)
 
