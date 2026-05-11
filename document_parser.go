@@ -103,8 +103,10 @@ func (docp *documentParser) consumeLinesUntil(el *element, term int, terms []int
 			continue
 		}
 		if docp.kind == term {
-			el.raw = bytes.TrimRight(el.raw, " \n")
-			return nil
+			if bytes.Equal(el.src, line) {
+				el.raw = bytes.TrimRight(el.raw, " \n")
+				return nil
+			}
 		}
 		for _, t = range terms {
 			if t == docp.kind {
@@ -348,8 +350,10 @@ func (docp *documentParser) parseBlock(parent *element, term int) {
 
 		switch docp.kind {
 		case term:
-			isTerm = true
-			continue
+			if bytes.Equal(parent.src, line) {
+				isTerm = true
+				continue
+			}
 		case lineKindEmpty:
 			line = nil
 			continue
@@ -579,6 +583,7 @@ func (docp *documentParser) parseBlock(parent *element, term int) {
 
 		case elKindBlockLiteral:
 			el.kind = docp.kind
+			el.src = line
 			el.addRole(classNameLiteralBlock)
 			line = docp.consumeLinesUntil(el, docp.kind, nil)
 			el.raw = applySubstitutions(docp.doc, el.raw)
@@ -597,6 +602,7 @@ func (docp *documentParser) parseBlock(parent *element, term int) {
 
 		case elKindBlockListing:
 			el.kind = docp.kind
+			el.src = line
 			el.addRole(classNameListingBlock)
 			line = docp.consumeLinesUntil(el, docp.kind, nil)
 			el.raw = preprocessBlockCode(docp.doc, el.raw)
@@ -624,6 +630,7 @@ func (docp *documentParser) parseBlock(parent *element, term int) {
 
 		case elKindBlockPassthrough:
 			el.kind = docp.kind
+			el.src = line
 			line = docp.consumeLinesUntil(el, docp.kind, nil)
 			parent.addChild(el)
 			el = &element{}
@@ -661,6 +668,7 @@ func (docp *documentParser) parseBlock(parent *element, term int) {
 
 		case elKindBlockOpen, elKindBlockExample, elKindBlockSidebar:
 			el.kind = docp.kind
+			el.src = line
 			docp.parseBlock(el, docp.kind)
 			parent.addChild(el)
 			el = new(element)
@@ -669,6 +677,7 @@ func (docp *documentParser) parseBlock(parent *element, term int) {
 
 		case elKindBlockExcerpts:
 			el.kind = docp.kind
+			el.src = line
 			if el.isStyleVerse() {
 				line = docp.consumeLinesUntil(
 					el,
@@ -718,6 +727,7 @@ func (docp *documentParser) parseBlock(parent *element, term int) {
 
 		case elKindTable:
 			el.kind = docp.kind
+			el.src = line
 			line = docp.consumeLinesUntil(el, docp.kind, nil)
 			parent.addChild(el)
 			el.postConsumeTable()
@@ -917,6 +927,7 @@ func (docp *documentParser) parseListBlock() (el *element, line []byte) {
 					roles: []string{classNameListingBlock},
 				},
 				kind: docp.kind,
+				src:  line,
 			}
 			docp.consumeLinesUntil(el, docp.kind, nil)
 			el.raw = preprocessBlockCode(docp.doc, el.raw)
@@ -926,6 +937,7 @@ func (docp *documentParser) parseListBlock() (el *element, line []byte) {
 		if docp.kind == elKindBlockOpen {
 			el = &element{
 				kind: docp.kind,
+				src:  line,
 			}
 			docp.parseBlock(el, docp.kind)
 			line = nil
@@ -1696,21 +1708,6 @@ func (docp *documentParser) whatKindOfLine(line []byte) (spaces, got []byte) {
 	case `--`:
 		docp.kind = elKindBlockOpen
 		return spaces, line
-	case `____`:
-		docp.kind = elKindBlockExcerpts
-		return spaces, line
-	case `....`:
-		docp.kind = elKindBlockLiteral
-		return nil, line
-	case `++++`:
-		docp.kind = elKindBlockPassthrough
-		return spaces, line
-	case `****`:
-		docp.kind = elKindBlockSidebar
-		return nil, line
-	case `====`:
-		docp.kind = elKindBlockExample
-		return spaces, line
 	case `[listing]`:
 		docp.kind = elKindBlockListingNamed
 		return nil, line
@@ -1720,6 +1717,24 @@ func (docp *documentParser) whatKindOfLine(line []byte) (spaces, got []byte) {
 	case `toc::[]`:
 		docp.kind = elKindMacroTOC
 		return spaces, line
+	}
+
+	if isLineBlock(line) {
+		switch string(line[:4]) {
+		case `====`:
+			docp.kind = elKindBlockExample
+		case `____`:
+			docp.kind = elKindBlockExcerpts
+		case `----`:
+			docp.kind = elKindBlockListing
+		case `....`:
+			docp.kind = elKindBlockLiteral
+		case `++++`:
+			docp.kind = elKindBlockPassthrough
+		case `****`:
+			docp.kind = elKindBlockSidebar
+		}
+		return nil, line
 	}
 
 	if bytes.HasPrefix(line, []byte(`|===`)) {
@@ -1880,7 +1895,7 @@ func (docp *documentParser) whatKindOfLine(line []byte) (spaces, got []byte) {
 			// --unknown // break here
 			break
 		}
-		if listItemChar == '-' && count == 4 && x == len(line) {
+		if listItemChar == '-' && count >= 4 && x == len(line) {
 			docp.kind = elKindBlockListing
 		} else {
 			docp.kind = lineKindText
@@ -1890,8 +1905,6 @@ func (docp *documentParser) whatKindOfLine(line []byte) (spaces, got []byte) {
 		switch string(line) {
 		case `+`:
 			docp.kind = lineKindListContinue
-		case `----`:
-			docp.kind = elKindBlockListing
 		default:
 			if isLineDescriptionItem(line) {
 				docp.kind = elKindListDescriptionItem

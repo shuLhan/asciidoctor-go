@@ -478,6 +478,24 @@ func isAdmonition(line []byte) bool {
 	return false
 }
 
+func isLineBlock(line []byte) bool {
+	if len(line) < 4 {
+		return false
+	}
+	c := line[0]
+	switch c {
+	case '=', '_', '-', '.', '+', '*':
+	default:
+		return false
+	}
+	for _, cc := range line[1:] {
+		if cc != c {
+			return false
+		}
+	}
+	return true
+}
+
 func isLineDescriptionItem(line []byte) bool {
 	var (
 		x int

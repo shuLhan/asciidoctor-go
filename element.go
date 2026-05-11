@@ -40,6 +40,13 @@ type element struct {
 
 	raw []byte // Unparsed content of element.
 
+	// The raw line from asciidoc input.
+	// It is used to match the open and close of block.
+	// For example, table that open with "|===" must also closed with
+	// "|===", listing block that open with "-----" must also closed with
+	// "-----", not "----".
+	src []byte
+
 	elementAttribute
 
 	rawLabel       bytes.Buffer
