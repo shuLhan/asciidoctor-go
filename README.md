@@ -24,110 +24,188 @@ and format in
 
 ## Features
 
-List of available formatting that are supported on current implementation.
-Each supported feature is linked to official
+The following list are features that supported on current implementation.
+Each supported features is listed based on items in the
 [AsciiDoc Language Documentation](https://docs.asciidoctor.org/asciidoc/latest)
+navigation items..
 
-- [Document header](https://docs.asciidoctor.org/asciidoc/latest/document/header/)
-  - [Document title](https://docs.asciidoctor.org/asciidoc/latest/document/title/).
-    This including meta `doctitle`, `showtitle!` and subtitle.
-  - [Author information](https://docs.asciidoctor.org/asciidoc/latest/document/author-information/)
-  - [Revision information](https://docs.asciidoctor.org/asciidoc/latest/document/revision-information/)
-  - [Metadata](https://docs.asciidoctor.org/asciidoc/latest/document/metadata/)
-- [Preamble](https://docs.asciidoctor.org/asciidoc/latest/blocks/preamble-and-lead/)
-- Sections
-  - Titles as HTML headings
-  - Auto-generated IDs
-  - Custom IDs
-  - Multiple Anchors
-  - Links
-  - Anchors
-  - Numbering
-  - Discrete headings
+Unless otherwise mentioned, all of the list item here means supported
+features, the other item prefixed with the following symbol has special
+meanings:
+⁉️ - partially implemented; ⛔ - Not implemented; 🔳 - TODO or maybe.
+
 - Blocks
-  - Title
-  - Metadata
-  - Delimited blocks
-- Paragraph
-  - Alignment
-  - Line breaks (" +\n")
-  - Lead style
-- Text formatting
-  - Bold and italic
+  - Delimited Blocks
+  - Add a Title to a Block
+  - Assign an ID
+  - Block Masquerading
+  - Troubleshooting Blocks.
+    The opening and closing delimiters of a delimited block must be the same
+    length.
+- Document Attributes
+  - Attribute Entries
+  - Declare Built-In Attribute. See list of supported attributes below.
+  - Declare Custom Attributes
+  - Unset Attributes
+  - Reference Document Attributes
+  - ⛔ Counters.
+    Rationale: Counters are a poorly defined feature in AsciiDoc and should
+    be avoided if possible.
+- Element Attributes
+  - Positional and Named Attributes
+  - ID Attribute
+  - Role Attribute
+  - 🔳 Options Attribute
+- Document header
+  - Document title. This including meta `doctitle`, `showtitle!`
+    - Subtitle
+  - Author Information
+  - Revision Information
+  - Document Metadata. See list of supported metadata below.
+  - Document Header Reference. See list of supported attributes below.
+- ⁉️ Document type. Only support `article` for now.
+- Sections
+  - Section Titles and Levels
+    - Activate Section Title Links
+  - Autogenerate Section IDs
+    - Change the ID Prefix and Separator
+  - Assign Custom IDs and Reference Text
+  - Section Numbers
+  - ⁉️ Section Styles for Articles and Books
+- Paragraphs
+  - Hard Line Breaks
+    - Inline line break syntax
+    - 🔳 hardbreaks option
+    - 🔳 hardbreaks-option attribute
+  - Preamble and Lead style
+  - Paragraph Alignment
+- Discrete Headings
+- Breaks
+  - Thematic breaks
+    - Markdown-style thematic breaks
+  - Page breaks
+- Text Formatting and Punctuation
+  - Bold
+  - Italic
+  - Monospace
+  - Literal Monospace
+  - 🔳 Text Span and Built-in Roles
+  - 🔳 Highlight
   - Quotation Marks and Apostrophes
   - Subscript and Superscript
-  - Monospace
-- Lists &#x221A;
-  - [Unordered Lists](https://docs.asciidoctor.org/asciidoc/latest/lists/unordered/) &#x221A; (see Notes below)
-    - Basic unordered list &#x221A;
-    - Nested unordered list &#x221A;
-    - Markers &#x221A;
-      - Default markers &#x221A;
-      - Custom markers &#x221A;
-  - [Ordered Lists](https://docs.asciidoctor.org/asciidoc/latest/lists/ordered/) &#x221A;
-    - Basic ordered list &#x221A;
-    - Nested ordered list &#x221A;
-    - Number styles &#x221A;
-  - [Checklists](https://docs.asciidoctor.org/asciidoc/latest/lists/checklist/) &#x221A;
-  - [Separating Lists](https://docs.asciidoctor.org/asciidoc/latest/lists/separating/) &#x221A;
+- Lists
+  - Unordered Lists (see Notes below)
+  - Ordered Lists
+  - Checklists
+  - Separating Lists
+  - Compound List Items
 - Description Lists
-  - [Description Lists](https://docs.asciidoctor.org/asciidoc/latest/lists/description/)
-    - Basic description list &#x221A;
-    - Mixing lists &#x221A;
-    - Nested description list &#x221A;
-  - Question and Answer Lists &#x221A;
-- Tables
-  - Columns
-  - Column formatting
-  - Cell formatting
-  - Header row
-  - Footer row
-  - Table width
-  - Table borders
-  - Striping
-  - Orientation
-  - Table caption
-  - Escaping the Cell Separator
-- Horizontal Rules
-  - Markdown-style horizontal rules
-- Page Break
-- URLs
-  - Link to Relative Files
+  - Horizontal Description List
+  - Question and Answer Lists
+  - ⛔ Description Lists With Marker.
+    Rationale: Not yet an official part of the AsciiDoc language.
+- Links
+  - Autolinks
+  - URL Macro
+  - Link Macro
+  - Link and URL Macro Attribute Parsing
+    - Link text alongside named attributes
+    - Target a separate window
+  - Mailto Macro
+    - Link text and named attributes
+    - 🔳 Subject and body
 - Cross References
-  - Automatic Anchors
-  - Defining an Anchor
-  - Internal Cross References
-  - Customizing the Cross Reference Text
-- [Footnotes](https://docs.asciidoctor.org/asciidoc/latest/macros/footnote/)
-- [Includes](https://docs.asciidoctor.org/asciidoc/latest/directives/include/)
+  - Document to Document Cross References
+  - ⛔ Cross Reference Text and Styles
+  - ⛔ Validate Cross References
+- Footnotes
 - Images
-- Video
-  - YouTube and Vimeo videos
-  - Supported Attributes
-- Audio
+- Audio and Video
+  - Audio macro syntax
+  - Video macro syntax
+    - Vimeo and YouTube videos
+  - Audio and video attributes and options
+- 🔳 Icons
+- 🔳 Keyboard Macro
+- 🔳 Button and Menu UI Macros
 - Admonition
-- Sidebar
-- Example
-- Prose Excerpts, Quotes and Verses
-  - Quote
-  - Verse
+- Sidebars
+- Example Blocks
+- Blockquotes
+  - Quoted block
+  - Quoted paragraph
+  - Excerpt
+  - ⛔ Markdown-style blockquotes
+- Verses
+  - verse style syntax
+  - Delimited verse block syntax
+- Verbatim and Sources Block
+  - Source Code Blocks.
+    - Using include directives in source blocks
+    - ⛔ Source Highlighting.
+    - ⛔ Highlight Select Lines
+    - ⛔ Highlight PHP Source Code
+  - Listing Blocks
+  - Literal Blocks
+  - ⛔ Callouts.
+    Rationale: There are too many programming/scripting languages in this
+    world with different syntax for comment.
+    Covering one language needs another parser to check and parse the
+    content based on comments.
+- Tables
+  - Build a Basic TAble
+  - Add a Title
+  - Add columns to a Table
+  - Add Cells and Rows to a Table
+  - Table Width
+  - Table Borders
+  - Table Striping
+  - Table Orientation
+  - Assign a Role to a Table
+  - ⛔ Nesting Tables.
+    Rationale: Nested table is not a good way to present information,
+    never should it be.
+  - Table Data Formats
+    - Escaping the Cell Separator
+- 🔳 Equations and Formulas (STEM)
+- Open Blocks
+- 🔳 Collapsible Blocks
 - Comments
-- Text Substitutions
+- Automatic Table of Contents
+  - Customize the TOC Title
+  - Adjust the TOC Depth
+  - Position the TOC
+  - TOC Attributes Reference
+- ⛔ Docinfo Files
+- Includes
+  - Offset Section Levels
+  - 🔳 Indent Included Content
+  - Use an Include File Multiple Times
+  - Include List Item Content
+  - ⛔ Include Content by Tagged Regions.
+    Rationale: the parser would need to know the language to be included and
+    parse the whole source code to check for comments and tags.
+  - ⛔ Include Content by Line Ranges
+  - ⛔ Include Content by URI.
+    Rationale: security and unreliable network connections.
+- ⛔ Conditionals
+  - `ifdef` and `ifndef` Directives
+  - `ifeval` Directive
+- Substitutions
   - Special Characters
   - Quotes
-  - Attributes (reference)
-  - Replacements
-  - Preventing Substitutions
-- Verbatim and Sources Block
-  - ❌ [Source Code Blocks](https://docs.asciidoctor.org/asciidoc/latest/verbatim/source-blocks/)
-  - ✅ [Listing Blocks](https://docs.asciidoctor.org/asciidoc/latest/verbatim/listing-blocks/)
-  - ✅ [Literal Blocks](https://docs.asciidoctor.org/asciidoc/latest/verbatim/literal-blocks/)
+  - Attribute References
+  - Character Replacements
+  - ⛔ Macros
+  - Post Replacements
+  - Customize the Substitutions Applied to Blocks
+  - Customize the Substitutions Applied to Text
+  - Escape and Prevent Substitutions
 - Passthroughs
   - Passthrough Blocks
-- Open Blocks
-- Predefined Attributes for Character Replacements
+  - Inline Passthroughs
 
-Supported document attribute references,
+Supported document metadata and attribute,
 
 - `author(_x)`
 - `authorinitials(_x)`
@@ -175,28 +253,6 @@ This module changes the anchor symbol position to the right side of heading
 text to prevent scroll on such layout, without absolute position and
 normal inline layout.
 
-### Unsupported markup
-
-The following markup will not supported either because its functionality is
-duplicate, or inconsistent with others markup, or not secure,
-
-- Header
-  - Subtitle partitioning.
-    Rationale: duplicate with the "Main: sub" format
-
-- Tables
-  - Nested tables.
-    Rationale: nested table is not a good way to present information,
-    never should it be.
-  - Using different cell separator
-
-- Includes
-  - [Include Content by Tagged Regions](https://docs.asciidoctor.org/asciidoc/latest/directives/include-tagged-regions/)
-    Rationale: the parser would need to know the language to be included and
-    parse the whole source code to check for comments and tags.
-  - [Include Content by URI](https://docs.asciidoctor.org/asciidoc/latest/directives/include-uri/)
-    Rationale: security and unreliable network connections.
-
 ### Unordered list item with hyphen
 
 The unordered list item with hyphen ('-') cause too much confusion and
@@ -225,33 +281,7 @@ simple list item
 > because the hyphen marker (-) doesn’t work for nested lists.
 > -- <https://docs.asciidoctor.org/asciidoc/latest/lists/unordered/#basic-unordered-list>
 
-## TODO
-
-List of features which may be implemented,
-
-- Sections
-  - Section styles
-- Paragraph
-  - Line breaks
-    - Per block "[%hardbreaks]"
-    - All document ":hardbreaks:"
-- Text formatting
-  - Custom Styling With Attributes
-- Tables
-  - Delimiter-Separated Values
-- Cross References
-  - Inter-document Cross References
-- Include Directive
-  - Offset Section Levels
-  - Indent Included Content
-  - Use an Include File Multiple Times
-  - Include List Item Content
-  - Include Content by Line Ranges
-- Text Substitutions
-  - Macros
-  - Incremental Substitutions
-- Passthroughs
-  - Passthrough Macros
+### TODO
 
 Future enhancements,
 
