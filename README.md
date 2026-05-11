@@ -1,5 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
 <!-- SPDX-FileCopyrightText: 2020 M. Shulhan <ms@kilabit.info> -->
-<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 
 # asciidoctor-go
 
@@ -313,5 +313,11 @@ Link to open an issue or request for new feature.
 Copyright 2021 M. Shulhan
 [&lt;ms@kilabit.info&gt;](mailto:ms@kilabit.info).
 
-This software is licensed under GNU General Public License version 3.0 or
-later.
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the Free
+Software Foundation, either version 3 of the License.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+more details.

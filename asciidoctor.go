@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: GPL-3.0-only
 // SPDX-FileCopyrightText: 2020 M. Shulhan <ms@kilabit.info>
 
 // Package asciidoctor is the Go module to parse the [AsciiDoc markup].

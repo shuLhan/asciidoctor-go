@@ -10,8 +10,8 @@ include::testdata/_includes/fragment1.adoc[]
 
 <div class="listingblock">
 <div class="content">
-<pre>// SPDX-FileCopyrightText: 2020 M. Shulhan &lt;ms@kilabit.info&gt;
-// SPDX-License-Identifier: GPL-3.0-or-later
+<pre>// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-FileCopyrightText: 2020 M. Shulhan &lt;ms@kilabit.info&gt;
 This is inside the fragment1.adoc.</pre>
 </div>
 </div>
@@ -29,8 +29,8 @@ after
 <div class="listingblock">
 <div class="content">
 <pre>before
+// SPDX-License-Identifier: GPL-3.0-only
 // SPDX-FileCopyrightText: 2020 M. Shulhan &lt;ms@kilabit.info&gt;
-// SPDX-License-Identifier: GPL-3.0-or-later
 This is inside the fragment1.adoc.
 after</pre>
 </div>
