@@ -12,6 +12,26 @@ Legend,
 * 🌼: Enhancement
 * 💧: Chores
 
+
+[#v0_7_5]
+== asciidoctor-go v0.7.5 (2026-05-11)
+
+**🌼 all: initialize the TOC title in Document Attributes.**
+
+This allow user to turn-off the TOC by setting it to
+":toc-title!:".
+
+**🌼 all: improve parsing block and table delimiters.**
+
+Previously, the opening and closing of block and table delimiters is
+parsed by fixed length.
+For example, an opening for listing block must have four characters of
+"-" ("----"), an opening for table must be "|===".
+
+This changes allow more that four characters as long as the length of
+open and closed delimiter line matched.
+
+
 [#v0_7_4]
 == asciidoctor-go v0.7.4 (2026-04-04)
 
