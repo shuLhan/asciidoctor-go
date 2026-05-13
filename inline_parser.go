@@ -851,7 +851,7 @@ func (pi *inlineParser) parseSubscript() bool {
 		x    int
 		prev byte
 	)
-	for x = 0; x < len(raw); x++ {
+	for x = range raw {
 		if raw[x] == pi.c {
 			if prev == '\\' {
 				continue
@@ -888,7 +888,7 @@ func (pi *inlineParser) parseSuperscript() bool {
 		x    int
 		prev byte
 	)
-	for x = 0; x < len(raw); x++ {
+	for x = range raw {
 		if raw[x] == pi.c {
 			if prev == '\\' {
 				continue
@@ -1056,7 +1056,7 @@ func indexByteUnescape(in []byte, c byte) (out []byte, idx int) {
 		isEsc bool
 	)
 	out = make([]byte, 0, len(in))
-	for x = 0; x < len(in); x++ {
+	for x = range in {
 		if in[x] == '\\' {
 			if isEsc {
 				out = append(out, '\\')
@@ -1096,7 +1096,7 @@ func indexUnescape(in []byte, token []byte) (out []byte, idx int) {
 	}
 
 	out = make([]byte, 0, len(in))
-	for x = 0; x < len(in); x++ {
+	for x = range in {
 		if in[x] == '\\' {
 			if isEsc {
 				out = append(out, '\\')
