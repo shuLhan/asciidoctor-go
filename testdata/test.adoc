@@ -1,5 +1,6 @@
-// SPDX-FileCopyrightText: 2020 M. Shulhan <ms@kilabit.info>
 // SPDX-License-Identifier: GPL-3.0-only
+// SPDX-FileCopyrightText: 2020 M. Shulhan <ms@kilabit.info>
+
 = _Example `Document` **title**_
 Author A <a@a.com>; Author mid_dle B <b@b.com>
 v1.1.1, 18 July 2020: remark

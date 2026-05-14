@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-FileCopyrightText: 2022 M. Shulhan <ms@kilabit.info>
+
 >>> input.adoc
 :fn-hail-and-rainbow: footnote:[The _double_ hail-and-rainbow level makes my toes tingle.]
 :fn-disclaimer: footnote:disclaimer[Opinions are my own.]

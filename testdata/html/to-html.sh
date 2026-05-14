@@ -1,4 +1,6 @@
 #!/bin/sh
+## SPDX-License-Identifier: GPL-3.0-only
+## SPDX-FileCopyrightText: 2022 M. Shulhan <ms@kilabit.info>
 
 ## Script to convert all adoc files to HTML without stylesheet.
 

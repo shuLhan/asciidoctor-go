@@ -1,7 +1,9 @@
 // SPDX-License-Identifier: GPL-3.0-only
 // SPDX-FileCopyrightText: 2020 M. Shulhan <ms@kilabit.info>
+
 /_doc/*.html
 /cover.html
 /cover.out
 /testdata/*.html
 /testdata/_includes/*.html
+/testdata/unsupported.html
