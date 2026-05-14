@@ -9,7 +9,7 @@ import (
 	"io"
 	"strings"
 
-	"git.sr.ht/~shulhan/pakakeh.go/lib/ascii"
+	"kilabit.info/pakakeh.go/lib/ascii"
 )
 
 // parseBlockImage parse the image block or line.

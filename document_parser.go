@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"io"
 
-	"git.sr.ht/~shulhan/pakakeh.go/lib/ascii"
+	"kilabit.info/pakakeh.go/lib/ascii"
 )
 
 // From the [Document.parse] its all start from parseBlock.

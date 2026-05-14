@@ -6,7 +6,7 @@ package asciidoctor
 import (
 	"bytes"
 
-	"git.sr.ht/~shulhan/pakakeh.go/lib/ascii"
+	"kilabit.info/pakakeh.go/lib/ascii"
 )
 
 // inlineParser is the one that responsible to parse text that contains inline

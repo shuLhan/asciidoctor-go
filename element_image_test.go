@@ -7,7 +7,7 @@ import (
 	"bytes"
 	"testing"
 
-	"git.sr.ht/~shulhan/pakakeh.go/lib/test"
+	"kilabit.info/pakakeh.go/lib/test"
 )
 
 func TestElementParseBlockImage(t *testing.T) {

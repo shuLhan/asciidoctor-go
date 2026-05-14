@@ -6,8 +6,8 @@ package asciidoctor
 import (
 	"strings"
 
-	"git.sr.ht/~shulhan/pakakeh.go/lib/ascii"
-	"git.sr.ht/~shulhan/pakakeh.go/lib/math/big"
+	"kilabit.info/pakakeh.go/lib/ascii"
+	"kilabit.info/pakakeh.go/lib/math/big"
 )
 
 const (

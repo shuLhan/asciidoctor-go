@@ -8,8 +8,8 @@ import (
 	"fmt"
 	"strings"
 
-	"git.sr.ht/~shulhan/pakakeh.go/lib/math/big"
-	libstrings "git.sr.ht/~shulhan/pakakeh.go/lib/strings"
+	"kilabit.info/pakakeh.go/lib/math/big"
+	libstrings "kilabit.info/pakakeh.go/lib/strings"
 )
 
 type elementTable struct {

@@ -10,7 +10,7 @@ import (
 	"net/url"
 	"strings"
 
-	"git.sr.ht/~shulhan/pakakeh.go/lib/ascii"
+	"kilabit.info/pakakeh.go/lib/ascii"
 )
 
 // element is the building block of asciidoc document.

@@ -1,5 +1,3 @@
-git.sr.ht/~shulhan/pakakeh.go v0.63.0 h1:j3uF2skC3+tEUD6Osd79XID1oA/8eSlmxh3Wg2EL7JA=
-git.sr.ht/~shulhan/pakakeh.go v0.63.0/go.mod h1:lw3LvAZvBb97lDZ5SMB1djKkg7fMJP1s2qPAtn3aPV8=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
 github.com/google/go-cmp v0.7.0/go.mod h1:pXiqmnSA92OHEEa9HXL2W4E7lf9JzCmGVUdgjX3N/iU=
 golang.org/x/exp v0.0.0-20260508232706-74f9aab9d74a h1:+3jdDGGB8NGb1Zktc737jlt3/A5f6UlwSzmvqUuufxw=
@@ -10,3 +8,5 @@ golang.org/x/sync v0.20.0 h1:e0PTpb7pjO8GAtTs2dQ6jYa5BWYlMuX047Dco/pItO4=
 golang.org/x/sync v0.20.0/go.mod h1:9xrNwdLfx4jkKbNva9FpL6vEN7evnE43NNNJQ2LF3+0=
 golang.org/x/tools v0.45.0 h1:18qN3FAooORvApf5XjCXgsuayZOEtXf6JK18I3+ONa8=
 golang.org/x/tools v0.45.0/go.mod h1:LuUGqqaXcXMEFEruIVJVm5mgDD8vww/z/SR1gQ4uE/0=
+kilabit.info/pakakeh.go v0.64.0 h1:4CBOYu/fHkVz7AhwhmerOzVJw7/DDVlUOqqYLaA65/s=
+kilabit.info/pakakeh.go v0.64.0/go.mod h1:n74mxc0TFkhskjsXsSVwAU4BG+SBwYGSHgPFrAsVlbc=

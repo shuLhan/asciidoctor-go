@@ -5,7 +5,7 @@ module kilabit.info/asciidoctor-go
 
 go 1.26.0
 
-require git.sr.ht/~shulhan/pakakeh.go v0.63.0
+require kilabit.info/pakakeh.go v0.64.0
 
 require (
 	golang.org/x/exp v0.0.0-20260508232706-74f9aab9d74a // indirect
@@ -14,4 +14,4 @@ require (
 	golang.org/x/tools v0.45.0 // indirect
 )
 
-//replace git.sr.ht/~shulhan/pakakeh.go => ../pakakeh.go
+//replace kilabit.info/pakakeh.go => ../pakakeh.go

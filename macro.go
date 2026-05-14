@@ -6,7 +6,7 @@ package asciidoctor
 import (
 	"strconv"
 
-	"git.sr.ht/~shulhan/pakakeh.go/lib/ascii"
+	"kilabit.info/pakakeh.go/lib/ascii"
 )
 
 // List of macro names.

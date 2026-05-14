@@ -10,7 +10,7 @@ package asciidoctor
 import (
 	_ "embed"
 
-	"git.sr.ht/~shulhan/pakakeh.go/lib/math/big"
+	"kilabit.info/pakakeh.go/lib/math/big"
 )
 
 // Version of this module.

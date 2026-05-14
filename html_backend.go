@@ -9,8 +9,8 @@ import (
 	"io"
 	"strings"
 
-	libascii "git.sr.ht/~shulhan/pakakeh.go/lib/ascii"
-	libstrings "git.sr.ht/~shulhan/pakakeh.go/lib/strings"
+	libascii "kilabit.info/pakakeh.go/lib/ascii"
+	libstrings "kilabit.info/pakakeh.go/lib/strings"
 )
 
 const (

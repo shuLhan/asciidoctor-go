@@ -6,8 +6,8 @@ package asciidoctor
 import (
 	"testing"
 
-	"git.sr.ht/~shulhan/pakakeh.go/lib/math/big"
-	"git.sr.ht/~shulhan/pakakeh.go/lib/test"
+	"kilabit.info/pakakeh.go/lib/math/big"
+	"kilabit.info/pakakeh.go/lib/test"
 )
 
 func TestParseAttrCols(t *testing.T) {
