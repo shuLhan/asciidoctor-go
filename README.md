@@ -9,7 +9,7 @@ and convert it into HTML5.
 
 For the front-end tooling that use this library to build static website
 see
-[ciigo](https://sr.ht/~shulhan/ciigo).
+[ciigo](https://kilabit.info/project/ciigo).
 
 ## Documentation
 
@@ -291,22 +291,17 @@ Future enhancements,
 ## Bugs
 
 Unknown.
-If you found one, please report it
-[here](https://todo.sr.ht/~shulhan/asciidoctor-go).
+If you found one, please report it to ms<at>kilabit.info.
 
 ## Development
+
+[Project page](https://kilabit.info/project/asciidoctor-go/).
 
 [Changelog](https://kilabit.info/project/asciidoctor-go/CHANGELOG.html)::
 List of each releases and their changes.
 
 [Repository](https://git.kilabit.info/asciidoctor-go/)::
 Link to the source code.
-
-[Mailing list](https://lists.sr.ht/~shulhan/asciidoctor-go)::
-Link to discussion or where to send the patches.
-
-[Issues](https://todo.sr.ht/~shulhan/asciidoctor-go)::
-Link to open an issue or request for new feature.
 
 ## License
 

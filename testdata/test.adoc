@@ -620,7 +620,7 @@ Cloud Providers::
 
 With link on label,
 
-https://pkg.go.dev/git.sr.ht/~shulhan/asciidoctor-go[asciidoctor-go]::
+https://pkg.go.dev/kilabit.info/asciidoctor-go[asciidoctor-go]::
     Native asciidoc markup language for Go.
 
 
