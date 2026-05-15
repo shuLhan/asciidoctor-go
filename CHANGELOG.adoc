@@ -4,6 +4,8 @@
 = Changelog for asciidoctor-go
 :sectanchors:
 :toc:
+:toc-title!:
+:toclevels: 1
 
 Legend,
 
@@ -11,6 +13,30 @@ Legend,
 * 🌱: New feature
 * 🌼: Enhancement
 * 💧: Chores
+
+
+[#v0_8_1]
+== asciidoctor-go v0.8.1 (2026-05-15)
+
+This is the second release after migration to new Go module path.
+
+Since asciidoctor-go is the bedrock of most of our Go modules, we need to
+release new one so all of our Go modules can be migrated.
+
+**💧 all: modernize codes using "go fix"**.
+
+**💧 all: use new module path for pakakeh.go**.
+
+**💧 all: update links to references new location**.
+
+For project related links it should reference
+https://kilabit.info/project/xxx, for git repository it should
+references to https://git.kilabit.info/xxx.
+
+**💧 all: embed the SPDX headers in files instead of using REUSE**.
+
+Using REUSE we may miss the year and actual copyright holder like we have
+in sunset.jpg file.
 
 
 [#v0_8_0]

@@ -14,7 +14,7 @@ import (
 )
 
 // Version of this module.
-const Version = `0.8.0`
+const Version = `0.8.1`
 
 const _lf = "\n"
 
